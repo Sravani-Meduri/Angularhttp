@@ -1,13 +1,89 @@
 {
   "posts": [
-    { "id": "1", "title": "a title", "views": 100 },
-    { "id": "2", "title": "another title", "views": 200 }
+    {
+      "id": "1",
+      "title": "a title",
+      "views": 100
+    },
+    {
+      "id": "2",
+      "title": "another title",
+      "views": 200
+    },
+    {
+      "id": "3",
+      "title": "super title",
+      "views": 10000
+    },
+    {
+      "id": "4",
+      "title": "nrmal title",
+      "views": 600
+    }
   ],
-  "comments": [
-    { "id": "1", "text": "a comment about post 1", "postId": "1" },
-    { "id": "2", "text": "another comment about post 1", "postId": "1" }
+  "Mobiles": [
+    {
+      "id": "1",
+      "Brand": "Samsung",
+      "Price": 20000,
+      "Location": "Bangalore"
+    },
+    {
+      "id": "2",
+      "Brand": " RealMe",
+      "Price": 30000,
+      "Location": "Hyderabad"
+    },
+    {
+      "id": "3",
+      "Brand": "Vivo",
+      "Price": 500000,
+      "Location": "Pune"
+    },
+    {
+      "id": "4",
+      "Brand": " Poko",
+      "Price": 100000,
+      "Location": "Chennai"
+    },
+    {
+      "id": "5",
+      "Brand": "Nothing",
+      "Price": 60000,
+      "Location": "Kadapa"
+    },
+    {
+      "Brand": "IQ",
+      "Price": 89000,
+      "Location": "Raipur",
+      "id": "6"
+    },
+    {
+      "id": "7",
+      "Brand": "Apple",
+      "Price": 100000
+    }
   ],
-  "profile": {
-    "name": "typicode"
-  }
+  "Students": [
+    {
+      "id": "1",
+      "name": "Sravani",
+      "Group": "cse"
+    },
+    {
+      "id": "2",
+      "name": " Hari",
+      "Group": "ece"
+    },
+    {
+      "id": "3",
+      "name": "Rojhith",
+      "Group": "eee"
+    },
+    {
+      "id": "4",
+      "name": " Alu",
+      "Group": "mech"
+    }
+  ]
 }

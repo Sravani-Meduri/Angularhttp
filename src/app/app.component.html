@@ -1,13 +1,18 @@
 <!--For showing conso;e data in UI-->
-<ul>
+<!-- <ul>
   <li *ngFor = "let item of data">
     <p >{{item.userId}}</p>
     <p >{{item.id}}</p>
     <p >{{item.title}}</p>
     <p >{{item.completed}}</p>
   </li>
-</ul>
-
+</ul> -->
+<input type = "text" [(ngModel)] = "MobileValue">
+<button (click) = "evtManageMobile()">Create</button>
+<button (click) = "GetDetailsByID(MobileValue)">GetByID</button>
+<button (click) = "UpdateDetailsByID(MobileValue)">Update</button>
+<button (click) = "PatchByID(MobileValue)">Patch</button>
+<button (click) = "Delete(MobileValue)">Delete</button>
 <!--0
 : 
 {userId: 1, id: 1, title: 'delectus aut autem', completed: false}-->
